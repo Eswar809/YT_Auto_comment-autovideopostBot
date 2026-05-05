@@ -1,0 +1,8 @@
+.env
+token.json
+client_secret_*.json
+__pycache__/
+.ruff_cache/
+uploaded_videos/
+videos_to_upload/
+*.mp4
